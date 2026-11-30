@@ -1,1 +1,34 @@
-Test
+Auswahl mehrerer vpns für heimserver 
+als vorstelung 
+
+bei welchen vpns sind die risikots und schutzbedarf hoch, und welche sidn gut, welche verkaufen nur scheisse für Geld. 
+
+
+BSI Grundschutz, häckchenliste, welche Bausteine brauch mein VPN und welche nicht, und welche muüssen noch gemacht werden aber man hatte keine zeit --- hat nichts mit vpn anbieter zu tun
+
+
+Plan: Heimsituation aussuchen, VPN Tunnel bauen, mit bsi Grundschutz Bausteine zusammensammeln, konfigurieren, Ziele verfolgen 
+
+Presi: WElche Bausteine brauch unser VPN für unserer Situation, WElche müssen noch gemacht werden, welche sind überflüsig, 
+
+
+Situation fürs Projekt:
+
+Ziele: 	aufschalten auf den Fileserver(Nextcloud) -- Was für Daten sind da, Fotos, git repos usw, sensible Daten
+	(aufschalten aufs Monitoring(uptime Kuma), ob Netzwerk Server und Netzwerk aktiv ist)
+	Überwachungskamera(unify) integriert ins Smarthome
+
+	Smarthome Kontrolle, sehr viel ausführlicher als auf dem Handy -- Welche Risiken ? 
+
+
+Verfügbarkeit -- Monetoring 
+
+Smarthome -- Nutzergruppe ? Man selber Familie ?  -- Verantwortung
+
+
+Struktur aufzeichen
+Ist und Soll zustand 
+
+Schutzbedarfs 
+Risiko 
+Modeelierung
