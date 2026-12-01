@@ -1,5 +1,5 @@
 
-# **Die 5 wichtigsten Unterschiede**
+# **Die 5 wichtigsten Unterschiede von OpenVPN, Tailscale und WireGuard**
 
 | Kriterium | OpenVPN | Tailscale | WireGuard |
 |---|---|---|---|
