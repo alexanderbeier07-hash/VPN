@@ -4,7 +4,7 @@
 
 Die Umgebung wird ausschließlich privat genutzt. Es gibt keine Geschäftsprozesse, Kunden oder Mitarbeitenden. Schäden betreffen daher vor allem:
 
-- die **Privatsphäre** der Bewohner (Fotos, Dokumente, Anwesenheitsdaten),
+- die **Privatsphäre** der Benutzer (Fotos, Dokumente, Anwesenheitsdaten),
 - die **Sicherheit des Wohnraums** (Smart-Home-Steuerung),
 - **finanzielle Schäden** (z. B. Identitätsdiebstahl, Hardwareersatz),
 - den **Komfort** und den **Zeitaufwand** für die Wiederherstellung.
