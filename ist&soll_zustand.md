@@ -1,14 +1,17 @@
-Ist-Zustand:
-Mini-PC mit ProxMox VE:
-Auf dem ProxMox befinden sich 4 VM's, wir werden aber nur die VM's 100 (VPN), 101 (NextCloud) und die 102 Uptime Kuma (Monitoring) verwenden
-VPN VM (100) ist bereits konfiguriert. Hier befindet sich die Anwendung Tailscale. Wir werden allerdings die Anwendung "WireGuard-PN" installieren und konfigurieren. Eine Gegenüberstellung der VPN-Lösungen wird noch erfolgen.
-Die VM (101) mit Nexcloud bzw. dem Fileserver ist auch bereits konfiguriert. Hier befinden sich Datein (Schulmaterial, Private Dokumente etc.) von allen Projektteilnehmern; dies muss in der Schutzbedarfs- und Risikoanalyse beachtet werden.
-Die VM (102) mit Uptime Kuma die Monitoring-Lösung ist auch bereits konfiguriert. Hier wird alles überwacht von Smart-Home über die VPN Verbindung bis hin zu Nexcloud und allgemeine Netzwerkverbindungen.
+# Ist-Zustand
 
+Der Mini-PC fungiert als Basis für die virtuelle Infrastruktur und wird mit Proxmox VE betrieben. Auf dem System sind insgesamt vier virtuelle Maschinen eingerichtet, von denen drei für das Projekt genutzt werden:
 
-Soll: 
+- **VM 100 – VPN:** Die virtuelle Maschine ist bereits eingerichtet und verwendet aktuell Tailscale. Im Rahmen des Projekts soll die bestehende Lösung durch WireGuard ersetzt und anschließend vollständig konfiguriert werden.
+- **VM 101 – Nextcloud bzw. Fileserver:** Diese Maschine ist ebenfalls bereits eingerichtet. Auf ihr werden Dateien der Projektteilnehmer gespeichert, darunter Schulmaterialien sowie private Dokumente. Aufgrund der sensiblen Inhalte sind Datenschutz und IT-Sicherheit besonders wichtig.
+- **VM 102 – Uptime Kuma:** Die virtuellen Maschinen und weitere Dienste werden mit Uptime Kuma überwacht. Dabei umfasst die Kontrolle unter anderem die VPN-Verbindung, den Nextcloud-Fileserver sowie weitere Netzwerkverbindungen. Besonders relevante Bereiche sind die Smart-Home-Anwendungen und die interne Kommunikation.
 
-VPN Tunnel mit dem man sich auf dem Heimserver drauf schalten kann.
-Auf dem Fileserver liegen Datein die ständig Verfügbar sein müssen weil die Datein benötigt werden um die Arbeitsfähigkeit zu gewährleisten.
-Die Monetoring Daten dienen zur Überwachung und gewährleistung der Verfügbarkeit von den einzelnen VMs.
-Das Smarthome Control Center dient der bequemen Steuerung von Smarthome funktionen von überall. Außerdem dient es der Verwaltung und überwachung des Hauses und von alles Smarthome Funktionen.
+# Soll-Zustand
+
+Die Umgebung soll einen sicheren und zuverlässigen Zugriff auf den Heimserver ermöglichen. Dafür wird ein VPN-Tunnel eingerichtet, über den sich berechtigte Personen von extern mit dem Heimnetzwerk verbinden können.
+
+Auf dem Fileserver sollen Dateien dauerhaft und unterbrechungsfrei verfügbar sein. Dadurch wird sichergestellt, dass benötigte Arbeitsmaterialien jederzeit zugänglich sind und die Arbeitsfähigkeit der Projektteilnehmer nicht eingeschränkt wird.
+
+Die Monitoring-Daten sollen einen Überblick über die Verfügbarkeit und den Zustand der einzelnen virtuellen Maschinen liefern. Mithilfe von Uptime Kuma können Ausfälle oder Verbindungsprobleme frühzeitig erkannt und behoben werden.
+
+Das Smart-Home-Control-Center soll die Verwaltung und Steuerung der Smart-Home-Funktionen erleichtern. Über eine sichere Verbindung soll es möglich sein, Geräte und Systeme von überall aus zu steuern und den Zustand des Hauses zu überwachen.
