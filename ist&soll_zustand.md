@@ -8,6 +8,7 @@ Die VM (102) mit Uptime Kuma die Monitoring-Lösung ist auch bereits konfigurier
 
 Soll: 
 
-VPN Tunnel mit dem man sich auf dem Heimserver drauf schalten kann. Auf dem Fileserver liegen Privat Dateien von Alex, Kenny und Hennes auf die Sie ständig zugreifen müsssen können.
-Außerdem soll man ein ständigen Zugriff auf alle Monetoring Daten von zb. Netzwerk oder Smarthome Daten haben sollen.
-Man soll das Smarthome von überall steuer können und verwalten können, dafür sorgt das Control Center auf dem Heimserver. 
+VPN Tunnel mit dem man sich auf dem Heimserver drauf schalten kann.
+Auf dem Fileserver liegen Datein die ständig Verfügbar sein müssen weil die Datein benötigt werden um die Arbeitsfähigkeit zu gewährleisten.
+Die Monetoring Daten dienen zur Überwachung und gewährleistung der Verfügbarkeit von den einzelnen VMs.
+Das Smarthome Control Center dient der bequemen Steuerung von Smarthome funktionen von überall. Außerdem dient es der Verwaltung und überwachung des Hauses und von alles Smarthome Funktionen.
