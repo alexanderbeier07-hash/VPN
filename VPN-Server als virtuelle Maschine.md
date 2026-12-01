@@ -9,3 +9,6 @@ Wir haben uns dazu entschieden, unseren VPN-Server als virtuelle Maschine (VM) a
 5. Einfache Wiederherstellung: Durch die Möglichkeiten von Proxmox können wir Backups und Snapshots der VM erstellen. Bei Problemen lässt sich der VPN-Server dadurch einfacher wiederherstellen.
 
 
+### Warum verwenden wir keinen separaten Client?
+
+Ein zusätzlicher Laptop oder Client wäre für diesen Zweck weniger sinnvoll. Wir haben kein weiteres Gerät, das dauerhaft eingeschaltet, zuverlässig mit dem Netzwerk verbunden und ausschließlich für den VPN-Betrieb verfügbar ist. Außerdem würde ein separates Gerät zusätzlichen Stromverbrauch und Verwaltungsaufwand verursachen.
