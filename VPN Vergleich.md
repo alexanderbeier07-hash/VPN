@@ -27,6 +27,15 @@ Wir entscheiden uns für WireGuard, weil es für unser Projekt die beste Kombina
 
 5. **Lernfaktor:** Durch die manuelle Einrichtung lernen wir wichtige IT-Grundlagen wie Netzwerkkonfiguration, Routing, Firewall-Regeln und Schlüsselverwaltung.
 
-### **Fazit**
 
-Unser Ziel ist es, mit WireGuard eine sichere, performante und eigenständig verwaltete VPN-Verbindung auf unserer Proxmox-Infrastruktur aufzubauen.
+## Warum haben wir uns gegen OpenVPN entschieden?
+
+OpenVPN ist eine sichere und etablierte VPN-Lösung. Für unser Projekt haben wir uns dennoch dagegen entschieden, da der Einrichtungs- und Verwaltungsaufwand höher ist als bei WireGuard.
+
+Insbesondere die Verwaltung von Zertifikaten und die umfangreichere Serverkonfiguration würden für unser kleines Projekt zusätzlichen Aufwand bedeuten.
+
+Da wir unsere VPN-Infrastruktur auf einem Proxmox-Server betreiben möchten, legen wir besonderen Wert auf eine schlanke, ressourcenschonende und übersichtliche Lösung.
+
+WireGuard erfüllt diese Anforderungen besser und ermöglicht uns gleichzeitig, wichtige Kenntnisse in den Bereichen Netzwerkkonfiguration, Routing, Firewall-Regeln und Schlüsselverwaltung zu sammeln.
+
+**OpenVPN ist nicht grundsätzlich schlechter oder unsicherer. Es bietet jedoch mehr Funktionen und Möglichkeiten, als wir für unser aktuelles Projekt benötigen.**
