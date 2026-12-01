@@ -35,13 +35,3 @@ Sie unterscheiden sich allerdings deutlich in ihrer Funktionsweise, Verwaltung, 
 | Kontrolle über Infrastruktur | 5/5 | 3/5 | 5/5 |
 | Wartungsfreundlichkeit | 3/5 | 5/5 | 3/5 |
 | Eignung für kleine IT-Teams | 4/5 | 5/5 | 4/5 |
-
-
-
-# Test-Tabelle
-
-| Name | Alter | Beruf |
-|---|---|---|
-| Max | 20 | IT |
-| Peter | 25 | Admin |
-
