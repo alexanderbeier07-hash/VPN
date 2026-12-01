@@ -1,3 +1,49 @@
 Vergleich: OpenVPN vs. Tailscale vs. WireGuard
 Alle drei Lösungen ermöglichen es, über das Internet eine sichere Verbindung zu einem anderen Netzwerk oder Server aufzubauen. 
 Sie unterscheiden sich allerdings deutlich in ihrer Funktionsweise, Verwaltung, Sicherheit und Komplexität.
+
+
+# VPN-Vergleich: OpenVPN vs. Tailscale vs. WireGuard
+
+| Kriterium | OpenVPN | Tailscale | WireGuard |
+|---|---|---|---|
+| Funktionsweise | Client-Server | Mesh-Netzwerk | Peer-to-Peer |
+| Sicherheit | Sehr hoch | Sehr hoch | Sehr hoch |
+| Verschlüsselung | TLS, AES u. a. | WireGuard (ChaCha20) | ChaCha20 |
+| Geschwindigkeit | Gut | Sehr gut | Sehr gut |
+| Einrichtung | Mittel bis schwer | Sehr einfach | Mittel |
+| Benutzerkonten | Lokal, LDAP, RADIUS etc. | Über Identitätsanbieter (SSO) | Keine integrierten Konten |
+| Geräteverwaltung | Über Server und Zertifikate | Zentrale Verwaltung | Manuell |
+| Benutzerverwaltung | Gut | Sehr gut | Aufwendig |
+| MFA | Über zusätzliche Authentifizierung | Über Identitätsanbieter | Nicht integriert |
+| NAT-Traversal | Eingeschränkt | Automatisch | Zusätzliche Konfiguration |
+| Plattformen | Windows, Linux, macOS, iOS, Android | Windows, Linux, macOS, iOS, Android | Windows, Linux, macOS, iOS, Android |
+| Kosten | Community Edition kostenlos | Kostenloser Einstieg, kostenpflichtige Tarife | Kostenlos |
+| Open Source | Ja | Clients ja, Control Plane proprietär | Ja |
+| Selbst hostbar | Ja | Standarddienst extern, Headscale als Alternative | Ja |
+| Wartungsaufwand | Mittel bis hoch | Gering | Mittel bis hoch |
+| Portfreigaben | Normalerweise erforderlich | Meist nicht erforderlich | Häufig erforderlich |
+| Relay-Unterstützung | Über VPN-Server | Ja (DERP) | Nicht integriert |
+
+## Bewertung für den IT-Einsatz
+
+| Bewertungskriterium | OpenVPN | Tailscale | WireGuard |
+|---|---:|---:|---:|
+| Einrichtungsaufwand | 3/5 | 5/5 | 3/5 |
+| Sicherheit | 5/5 | 5/5 | 5/5 |
+| Benutzerverwaltung | 4/5 | 5/5 | 2/5 |
+| Kontrolle über Infrastruktur | 5/5 | 3/5 | 5/5 |
+| Wartungsfreundlichkeit | 3/5 | 5/5 | 3/5 |
+| Eignung für kleine IT-Teams | 4/5 | 5/5 | 4/5 |
+
+## Kurzfazit
+
+- **OpenVPN:** Klassische VPN-Lösung mit umfangreichen Konfigurations- und Authentifizierungsmöglichkeiten.
+- **Tailscale:** Einfache Verwaltung, automatische Geräteverbindungen und zentrale Zugriffskontrolle.
+- **WireGuard:** Schnelles, schlankes VPN-Protokoll mit hoher Kontrolle, aber mehr manuellem Verwaltungsaufwand.
+
+## Empfehlung
+
+Für kleine IT-Teams und Proxmox-Umgebungen ist Tailscale besonders interessant. Es ermöglicht eine einfache Geräteverwaltung und gezielte Zugriffsrechte, ohne dass umfangreiche Routerkonfigurationen erforderlich sind.
+
+Die Bewertung ist eine qualitative Einschätzung und kann je nach Konfiguration und Einsatzumgebung abweichen.
