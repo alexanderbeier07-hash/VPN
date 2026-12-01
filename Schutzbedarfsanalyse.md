@@ -1,3 +1,3 @@
 In diesem Dokument wird die Schutzbedarfsanalyse stattfinden. 
-Inhalt der Schutzbedarfsanalyse wird sein: Virtualisierungshardware (Mini-PC), Virtuelle Maschinen, VPN-Tunnel und die Clients
+Inhalt der Schutzbedarfsanalyse wird sein: Virtualisierungshost (Mini-PC mit ProxMox VE), Virtuelle Maschinen, VPN-Tunnel und die Clients
 
