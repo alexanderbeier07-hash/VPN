@@ -39,3 +39,17 @@ Da wir unsere VPN-Infrastruktur auf einem Proxmox-Server betreiben möchten, leg
 WireGuard erfüllt diese Anforderungen besser und ermöglicht uns gleichzeitig, wichtige Kenntnisse in den Bereichen Netzwerkkonfiguration, Routing, Firewall-Regeln und Schlüsselverwaltung zu sammeln.
 
 **OpenVPN ist nicht grundsätzlich schlechter oder unsicherer. Es bietet jedoch mehr Funktionen und Möglichkeiten, als wir für unser aktuelles Projekt benötigen.**
+
+
+## Warum haben wir uns gegen Tailscale entschieden?
+
+Tailscale ist eine moderne und sichere VPN-Lösung, die auf WireGuard basiert. Sie bietet eine einfache Einrichtung, zentrale Benutzerverwaltung und automatische Netzwerkverbindungen.
+
+Für unser Projekt haben wir uns dennoch gegen Tailscale entschieden, da wir unsere VPN-Infrastruktur möglichst vollständig selbst verwalten möchten.
+
+Ein entscheidender Nachteil für unser Vorhaben ist die Abhängigkeit von der externen Tailscale-Control-Plane. Diese übernimmt wichtige Verwaltungsaufgaben wie die Gerätekoordination, Schlüsselverteilung und Zugriffskontrolle.
+
+Außerdem möchten wir uns intensiver mit der technischen Einrichtung eines VPNs beschäftigen. Da Tailscale viele Aufgaben automatisiert, würden wir weniger praktische Erfahrungen mit Routing, Firewall-Regeln und Schlüsselverwaltung sammeln.
+
+**Tailscale ist nicht  schlechter oder unsicherer als WireGuard. Es bietet jedoch einen höheren Automatisierungsgrad, während wir bei unserem Projekt bewusst mehr Kontrolle über die eigene Infrastruktur und deren Konfiguration behalten möchten.**
+
