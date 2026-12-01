@@ -27,6 +27,8 @@ Wir entscheiden uns für WireGuard, weil es für unser Projekt die beste Kombina
 
 5. **Lernfaktor:** Durch die manuelle Einrichtung lernen wir wichtige IT-Grundlagen wie Netzwerkkonfiguration, Routing, Firewall-Regeln und Schlüsselverwaltung.
 
+   
+
 
 ## Warum haben wir uns gegen OpenVPN entschieden?
 
@@ -39,6 +41,8 @@ Da wir unsere VPN-Infrastruktur auf einem Proxmox-Server betreiben möchten, leg
 WireGuard erfüllt diese Anforderungen besser und ermöglicht uns gleichzeitig, wichtige Kenntnisse in den Bereichen Netzwerkkonfiguration, Routing, Firewall-Regeln und Schlüsselverwaltung zu sammeln.
 
 **OpenVPN ist nicht grundsätzlich schlechter oder unsicherer. Es bietet jedoch mehr Funktionen und Möglichkeiten, als wir für unser aktuelles Projekt benötigen.**
+
+
 
 
 ## Warum haben wir uns gegen Tailscale entschieden?
