@@ -45,7 +45,7 @@ Die Umgebung wird ausschließlich privat genutzt. Es gibt keine Geschäftsprozes
 
 | Schutzziel | Schutzbedarf | Realitätsnahes Szenario | Mögliche Auswirkungen | Begründung |
 |---|---|---|---|---|
-| **Vertraulichkeit** | Hoch | Ein Familienmitglied teilt ein Fotoalbum per öffentlichem Link ohne Passwort und Ablaufdatum. Der Link wird in einem Gruppenchat weitergeleitet. Zusätzlich liegen in Nextcloud eingescannte Ausweise, Steuerbescheide und Arztbriefe. | Private Fotos und persönliche Dokumente gelangen an Unbekannte. Mit Ausweiskopien und Steuerdaten ist Identitätsdiebstahl möglich. | Nextcloud speichert die sensibelsten persönlichen Daten der Haushaltsmitglieder, darunter auch Gesundheitsdaten. |
+| **Vertraulichkeit** | Sehr Hoch | Ein Familienmitglied teilt ein Fotoalbum per öffentlichem Link ohne Passwort und Ablaufdatum. Der Link wird in einem Gruppenchat weitergeleitet. Zusätzlich liegen in Nextcloud eingescannte Ausweise, Steuerbescheide und Arztbriefe. | Private Fotos und persönliche Dokumente gelangen an Unbekannte. Mit Ausweiskopien und Steuerdaten ist Identitätsdiebstahl möglich. | Nextcloud speichert die sensibelsten persönlichen Daten der Haushaltsmitglieder, darunter auch Gesundheitsdaten. |
 | **Integrität** | Hoch | Ein Windows-Client wird mit Ransomware infiziert. Über den Nextcloud-Sync-Client werden die verschlüsselten Dateien auf den Server synchronisiert und überschreiben dort die Originale. | Familienfotos und Dokumente aus vielen Jahren sind unbrauchbar. Sind die Backups nicht vom Host getrennt, sind sie ebenfalls betroffen. | Viele Daten sind unwiederbringlich (z. B. Fotos). Ein Verlust oder eine unbemerkte Veränderung wiegt daher schwer. |
 | **Verfügbarkeit** | Normal | Ein Nextcloud-Update über den Webupdater bricht ab, und die Instanz bleibt im Wartungsmodus hängen. | Für einige Stunden bis zu einem Tag ist kein Zugriff auf die Cloud-Dateien möglich. Lokal synchronisierte Dateien bleiben auf den Clients nutzbar. | Ein vorübergehender Ausfall ist ärgerlich, hat im privaten Umfeld aber keine ernsten Folgen. |
 
@@ -69,8 +69,8 @@ Die Umgebung wird ausschließlich privat genutzt. Es gibt keine Geschäftsprozes
 
 | Schutzziel | Schutzbedarf | Realitätsnahes Szenario | Mögliche Auswirkungen | Begründung |
 |---|---|---|---|---|
-| **Vertraulichkeit** | Hoch | Ein Angreifer verschafft sich Zugriff auf Home Assistant und liest den Verlauf von Bewegungsmeldern, Türkontakten, Anwesenheitserkennung (Handy-Ortung) und Kamerabildern aus. | Er erkennt genau, wann niemand zu Hause ist (z. B. Urlaub, feste Arbeitszeiten), und kann einen Einbruch gezielt planen. Kamerabilder verletzen die Privatsphäre. | Anwesenheits- und Kameradaten erlauben ein genaues Bewegungsprofil der Bewohner. |
-| **Integrität** | Hoch | Über ein gestohlenes Smartphone mit eingeloggter Home-Assistant-App öffnet jemand das Garagentor oder schaltet die Alarmfunktion ab. Oder eine fehlerhafte Automation dreht im Winter die Heizung während des Urlaubs auf 5 °C herunter. | Unbefugter Zutritt zum Haus. Frostschäden an Leitungen, Schimmelbildung oder hohe Energiekosten. | Manipulierte Steuerbefehle wirken direkt auf das Wohnumfeld. *Hinweis: Steuert Home Assistant ein Türschloss oder eine Alarmanlage, ist „Sehr hoch“ anzusetzen.* |
+| **Vertraulichkeit** | Sehr Hoch | Ein Angreifer verschafft sich Zugriff auf Home Assistant und liest den Verlauf von Bewegungsmeldern, Türkontakten, Anwesenheitserkennung (Handy-Ortung) und Kamerabildern aus. | Er erkennt genau, wann niemand zu Hause ist (z. B. Urlaub, feste Arbeitszeiten), und kann einen Einbruch gezielt planen. Kamerabilder verletzen die Privatsphäre. | Anwesenheits- und Kameradaten erlauben ein genaues Bewegungsprofil der Bewohner. |
+| **Integrität**| Hoch* | Über ein gestohlenes Smartphone mit eingeloggter Home-Assistant-App öffnet jemand das Garagentor oder schaltet die Alarmfunktion ab. Oder eine fehlerhafte Automation dreht im Winter die Heizung während des Urlaubs auf 5 °C herunter. | Unbefugter Zutritt zum Haus. Frostschäden an Leitungen, Schimmelbildung oder hohe Energiekosten. | Manipulierte Steuerbefehle wirken direkt auf das Wohnumfeld. *Hinweis: Steuert Home Assistant ein Türschloss oder eine Alarmanlage, ist „Sehr hoch“ anzusetzen.* |
 | **Verfügbarkeit** | Normal | Die VM hängt nach einem Update, oder der Zigbee-USB-Stick wird nach einem Neustart nicht mehr an die VM durchgereicht. | Automationen laufen nicht (Licht, Rollläden, Heizplan). Die Geräte lassen sich aber weiterhin manuell über Schalter und Thermostate bedienen. | Es gibt manuelle Ausweichmöglichkeiten; der Ausfall betrifft hauptsächlich den Komfort. |
 
 ---
@@ -92,7 +92,7 @@ Die Umgebung wird ausschließlich privat genutzt. Es gibt keine Geschäftsprozes
 | Schutzziel | Schutzbedarf | Realitätsnahes Szenario | Mögliche Auswirkungen | Begründung |
 |---|---|---|---|---|
 | **Vertraulichkeit** | Hoch | Das Notebook wird aus dem Auto gestohlen. BitLocker ist nicht aktiv (häufig bei Windows Home), und die WireGuard-Konfiguration liegt als `.conf`-Datei im Download-Ordner. | Der Dieb liest lokal synchronisierte Nextcloud-Dateien und gespeicherte Browserpasswörter aus und kann sich mit der Konfigurationsdatei ins Heimnetz verbinden. | Auf dem Client liegen Kopien privater Daten und der Schlüssel für den Zugang ins Heimnetz. |
-| **Integrität** | Hoch | Der Familien-PC wird gemeinsam genutzt. Ein Kind lädt einen „Spiele-Cheat“ herunter, der einen Infostealer oder Ransomware enthält. Das Benutzerkonto hat Administratorrechte. | Die Schadsoftware verschlüsselt lokale Daten, gelangt über den Sync-Client in die Nextcloud und erreicht über den aktiven VPN-Tunnel weitere Heimgeräte. | Ein verbundener Client gilt als Teil des Heimnetzes. Seine Kompromittierung gefährdet die Server-VMs. |
+| **Integrität** | Hoch | Ein Client-PC wird gemeinsam genutzt. Ein Benutzer lädt unabsichtlich Datein, die Infostealer oder Ransomware beinhalten herunter. Das Benutzerkonto hat Administratorrechte. | Die Schadsoftware verschlüsselt lokale Daten, gelangt über den Sync-Client in die Nextcloud und erreicht über den aktiven VPN-Tunnel weitere Heimgeräte. | Ein verbundener Client gilt als Teil des Heimnetzes. Seine Kompromittierung gefährdet die Server-VMs. |
 | **Verfügbarkeit** | Normal | Ein fehlerhaftes Windows-Update führt zu einer Bootschleife, oder die Festplatte des Notebooks ist defekt. | Der Rechner ist für einige Tage nicht nutzbar. Die Daten bleiben in Nextcloud erhalten. | Es gibt Ausweichgeräte (Smartphone, andere PCs im Haushalt). Der Ausfall betrifft nur ein Gerät. |
 
 ### 4.2 Android-Client (privates Smartphone)
@@ -110,10 +110,10 @@ Die Umgebung wird ausschließlich privat genutzt. Es gibt keine Geschäftsprozes
 | Zielobjekt | Vertraulichkeit | Integrität | Verfügbarkeit |
 |---|---|---|---|
 | Virtualisierungshost (Proxmox VE) | Hoch | Hoch | Hoch (Kumulationseffekt) |
-| Fileserver (Nextcloud-VM) | Hoch | Hoch | Normal |
+| Fileserver (Nextcloud-VM) | Sehr Hoch | Hoch | Normal |
 | Monitoring (Uptime-Kuma-VM) | Normal | Hoch | Normal |
 | VPN (WireGuard-VM) | Hoch | Hoch | Normal |
-| Smart Home (Home Assistant) | Hoch | Hoch* | Normal |
+| Smart Home (Home Assistant) | Sehr Hoch | Hoch* | Normal |
 | VPN-Tunnel (Client-to-Site, 1:n) | Hoch | Hoch | Normal |
 | Windows-Client | Hoch | Hoch | Normal |
 | Android-Client | Hoch | Hoch | Normal |
