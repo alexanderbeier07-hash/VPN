@@ -4,6 +4,7 @@
 Basisanforderungen wurden zuerst geplant. Verbleibende Anforderungen:  
 
 NET.3.3.A3	Sichere Installation von VPN-Endgeräten	Die Installation der VPN-Komponenten sowie eventuelle Abweichungen von den Planungsvorgaben SOLLTEN dokumentiert werden.
+
 NET.3.3.A4	Sichere Konfiguration eines VPN	Diese SOLLTE geeignet dokumentiert werden.
 
 ### SYS.1.5 Virtualisierung
