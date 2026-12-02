@@ -7,7 +7,7 @@ NET.3.2
 FÜr Späteren Zeitpunkt bzw. für weitere Härtung des Systems sinnvoll:
 
 ### NET.3.3 VPN
-Bissendorfern wurden zuerst geplant. verbleibende Anforderungen:  
+Basisanforderungen wurden zuerst geplant. verbleibende Anforderungen:  
 
 NET.3.3.A3	Sichere Installation von VPN-Endgeräten	Die Installation der VPN-Komponenten sowie eventuelle Abweichungen von den Planungsvorgaben SOLLTEN dokumentiert werden.
 NET.3.3.A4	Sichere Konfiguration eines VPN	Diese SOLLTE geeignet dokumentiert werden.
