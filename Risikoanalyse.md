@@ -22,4 +22,4 @@
 |  G0.45 Datenverlust   |selten|begrentzt |gering | | 
 |  G0.46 Integritätsverlust schützenswerter Informationen  |selten|exsistenzbedrohend |mittel | | 
 
-
+begrenzt*= Bei Smarthome, wenn elektronische Schlösser nicht mehr funktionieren
