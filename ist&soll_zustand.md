@@ -1,6 +1,6 @@
 # Ist-Zustand
 
-Der Mini-PC fungiert als Basis für die virtuelle Infrastruktur und wird mit Proxmox VE betrieben. Auf dem System sind insgesamt vier virtuelle Maschinen eingerichtet, von denen drei für das Projekt genutzt werden:
+Der Mini-PC fungiert als Basis für die virtuelle Infrastruktur und wird mit Proxmox VE betrieben. Auf dem System sind insgesamt fünf virtuelle Maschinen eingerichtet, von denen drei für das Projekt genutzt werden:
 
 - **VM 104 – VPN:** Die virtuelle Maschine ist bereits eingerichtet und verwendet aktuell Tailscale. Im Rahmen des Projekts soll die bestehende Lösung durch WireGuard ersetzt und anschließend vollständig konfiguriert werden.
 - **VM 101 – Nextcloud bzw. Fileserver:** Diese Maschine ist ebenfalls bereits eingerichtet. Auf ihr werden Dateien der Projektteilnehmer gespeichert, darunter Schulmaterialien sowie private Dokumente. Aufgrund der sensiblen Inhalte sind Datenschutz und IT-Sicherheit besonders wichtig.
