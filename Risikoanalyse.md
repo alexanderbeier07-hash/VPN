@@ -13,7 +13,7 @@
 |  G0.24 Zerstören von Geräten oder Dateiträgern  |selten |beträchtlich |mittel |	Regelmäßige Backups und Wiederherstellungsmöglichkeiten vorsehen|
 |  G0.25 Ausfall von Geräten oder Dateiträgern |mittel|begrentzt |gering |VPN-VM regelmäßig sichern und Wiederherstellung auf dem Proxmox-Host testen|
 |  G0.26 Fehlfunktion von Geräten oder Dateiträgern |mittel |begrentzt |gering |Systemüberwachung und regelmäßige Funktionstests durchführen|
-|  G0.30 Unberechtigte nutzung oder Administration von Geräten und Systemen |mittel |beträchtlich |hoch |Individuelle VPN-Zugänge und Schlüssel verwenden; nicht benötigte Zugänge sperren|
+|  G0.30 Unberechtigte nutzung oder Administration von Geräten und Systemen |mittel |beträchtlich |**hoch** |Individuelle VPN-Zugänge und Schlüssel verwenden; nicht benötigte Zugänge sperren|
 |  G0.31 Fehlerhafte Nutzung von Geräten oder Systemen   |häufig|begrentzt |gering |Dokumentation und klare Installationsanleitungen für Benutzer erstellen|  
 |  G0.32 Missbrauch von Berechtigungen   |mittel | beträchtlich |**hoch** |Berechtigungen nach dem Minimalprinzip vergeben und regelmäßig überprüfen| 
 |  G0.40 Verhinderung von Diensten(Denial of Service)  |selten|begrentzt* |gering |Firewall-Regeln, Überwachung und Begrenzung unnötiger Netzwerkzugriffe| 
