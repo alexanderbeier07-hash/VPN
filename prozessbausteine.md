@@ -17,3 +17,6 @@ Für die Zukunft ist die Standard Absicherung sinnvoll.
 
 [Checkliste_NET.3.3.xlsx](https://github.com/user-attachments/files/35738650/Checkliste_NET.3.3.xlsx)
 
+[Checkliste_NET.3.2.xlsx](https://github.com/user-attachments/files/35863988/Checkliste_NET.3.2.xlsx)
+
+
