@@ -319,14 +319,7 @@ wg-quick down wg0
 ```
 
 ## 8. Was noch fehlt
-
-Die folgenden Punkte sind **noch nicht abgeschlossen**:
-
-1. **Smartphone-Peer hinzufügen:** Auf dem Smartphone muss ein WireGuard-Schlüsselpaar erzeugt werden. Der öffentliche Schlüssel des Smartphones wird in `wg0.conf` unter einem `[Peer]`-Abschnitt eingetragen. Der private Schlüssel bleibt auf dem Smartphone.
-2. **Client-Konfiguration erstellen:** Die iPhone-Konfiguration benötigt unter anderem die Client-Adresse `10.8.0.2/32`, den öffentlichen Server-Schlüssel und einen passenden `Endpoint`.
-3. **QR-Code erzeugen:** Erst wenn die vollständige Client-Konfiguration korrekt ist, kann daraus ein QR-Code erzeugt werden. Der QR-Code enthält vertrauliche Client-Konfigurationsdaten und darf nicht öffentlich geteilt oder in GitHub gespeichert werden.
-4. **Erreichbarkeit von außen lösen:** Der WireGuard-Server muss vom iPhone über UDP-Port `51820` erreichbar sein. Eine Tailscale-Verbindung vom Debian-Client zum Proxmox-Netzwerk macht den WireGuard-Port nicht automatisch aus dem Internet erreichbar.
-5. **Firewall und Routing testen:** Nach Herstellung eines Handshakes müssen Zugriff auf den Proxmox-Host und auf die gewünschten Dienste getestet werden.
+- Windows Client 
 
 ### Warum die externe Erreichbarkeit noch ein Problem ist
 
