@@ -636,31 +636,20 @@ Ein fehlgeschlagener Ping beweist nicht immer, dass eine Verbindung vollständig
 Jedes Teammitglied ergänzt für die von ihm umgesetzte Komponente einen eigenen Erfahrungsbericht. So wird sichtbar, wer welchen Teil entwickelt und getestet hat.
 
 ```text
-Name des Teammitglieds:
-Implementierte Komponente:
-Verwendetes Betriebssystem / Version:
-Verwendete Software / Version:
+Name des Teammitglieds: Alexander
+### Mein Projektbeitrag – WireGuard und Tailscale
 
-1. Ziel der Komponente
-Welche Aufgabe hat die Komponente im Gesamtsystem?
+Ich habe den WireGuard-Server auf einem separaten Debian-Client eingerichtet und mit unserem bestehenden Tailscale-Netzwerk verbunden.
 
-2. Umsetzung
-Welche Schritte und Befehle waren notwendig?
-Welche Konfigurationsdateien wurden geändert?
+Dazu gehörten die Installation, die Erstellung der Schlüssel, die Konfiguration von WireGuard sowie die Einrichtung von IP-Forwarding, Firewall- und NAT-Regeln.
 
-3. Tests
-Welche Geräte und Betriebssysteme wurden tatsächlich getestet?
-Welche Tests waren erfolgreich?
-Welche Fehler sind aufgetreten und wie wurden sie behoben?
+Unser Ziel war, dass sich ein iPhone ausschließlich über WireGuard verbinden kann und trotzdem Zugriff auf unser internes Proxmox-Netzwerk erhält. Dafür leitet der Debian-Client den Datenverkehr über Tailscale an den VPN-LXC auf Proxmox weiter.
 
-4. Alternativen
-Welche anderen Programme oder Clients wurden ausprobiert?
-Was hat funktioniert und was nicht?
-Welche Lösung wird für zukünftige Schüler empfohlen?
+**Meine wichtigste Erkenntnis:** Eine VPN-Verbindung allein reicht nicht aus. Routing, IP-Forwarding und Firewall-Regeln müssen ebenfalls richtig eingerichtet sein, damit die verschiedenen Netzwerke miteinander kommunizieren können.
 
-5. Lessons Learned
-Was würden Sie beim nächsten Mal anders machen?
-Welche drei Tipps würden Sie nachfolgenden Schülern geben?
+**Meine Empfehlung:** Zuerst jede VPN-Verbindung einzeln testen und anschließend miteinander verbinden. Private Schlüssel sollten außerdem niemals öffentlich gespeichert werden.
+
+
 ```
 
 ---
