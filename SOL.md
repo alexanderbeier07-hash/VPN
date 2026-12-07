@@ -649,9 +649,8 @@ Unser Ziel war, dass sich ein iPhone ausschließlich über WireGuard verbinden k
 
 **Meine Empfehlung:** Zuerst jede VPN-Verbindung einzeln testen und anschließend miteinander verbinden. Private Schlüssel sollten außerdem niemals öffentlich gespeichert werden.
 
-## Aufgabenverteilung und Zielsetzung
 
-### Beitrag von Kenny Kleeberg
+### Beitrag von Kenny 
 
  Projektplanung:  Mitarbeit an der Planung: Festlegung des Aufbaus (Strukturplan), Auswahl der Zielobjekte und Vorgehen im Projekt. Schaffung eines klaren Rahmens, damit alle weiteren Schritte auf einer gemeinsamen Grundlage aufbauen.
 Schutzbedarfsanalyse: Mitgestaltung der Bewertung von VMs, VPN-Tunnel und Clients (Windows, Android, iOS) nach den Schutzzielen Vertraulichkeit, Integrität und Verfügbarkeit. Ermittlung, welche Komponenten wie stark geschützt werden müssen, damit Sicherheitsmaßnahmen gezielt dort ansetzen, wo sie den größten Nutzen haben.
