@@ -649,6 +649,25 @@ Unser Ziel war, dass sich ein iPhone ausschließlich über WireGuard verbinden k
 
 **Meine Empfehlung:** Zuerst jede VPN-Verbindung einzeln testen und anschließend miteinander verbinden. Private Schlüssel sollten außerdem niemals öffentlich gespeichert werden.
 
+## Aufgabenverteilung und Zielsetzung
+
+### Beitrag von Kenny Kleeberg
+
+| Aufgabe | Inhalt | Zweck |
+|---|---|---|
+| **Projektplanung** | Mitarbeit an der Planung: Festlegung des Aufbaus (Strukturplan), Auswahl der Zielobjekte und Vorgehen im Projekt | Schaffung eines klaren Rahmens, damit alle weiteren Schritte auf einer gemeinsamen Grundlage aufbauen |
+| **Schutzbedarfsanalyse** | Mitgestaltung der Bewertung von VMs, VPN-Tunnel und Clients (Windows, Android, iOS) nach den Schutzzielen Vertraulichkeit, Integrität und Verfügbarkeit | Ermittlung, welche Komponenten wie stark geschützt werden müssen, damit Sicherheitsmaßnahmen gezielt dort ansetzen, wo sie den größten Nutzen haben |
+| **Risikoanalyse** | Mitarbeit bei der Ermittlung und Bewertung realistischer Gefährdungen für die einzelnen Zielobjekte durch die Elementaren Gefährunden des BSI (G.01-G.047) | Erkennen der größten Risiken und Festlegen, welche Schwachstellen zuerst behoben werden sollten |
+| **Modellierung nach BSI IT-Grundschutz** | Mitgestaltung der Zuordnung der Bausteine **SYS.1.5 Virtualisierung**, **NET.3.3 VPN** und **NET.3.2 Firewall** zu den Zielobjekten sowie Prüfung der jeweiligen Anforderungen | Vergleich der Umgebung mit einem anerkannten Sicherheitsstandard, um Lücken nachvollziehbar aufzuzeigen |
+
+### Zielsetzung
+
+Ziel des Projekts war es, den **VPN-Tunnel** zwischen dem Proxmox-Host und den Clients so sicher wie möglich zu gestalten. Gleichzeitig sollten der **Virtualisierungshost** und die darauf betriebenen **virtuellen Maschinen** wirksam vor Angriffen geschützt werden. Als Grundlage dienten die Schutzbedarfsanalyse, die Risikoanalyse und die Modellierung nach BSI IT-Grundschutz. So wurden Sicherheitsmaßnahmen nicht nach Gefühl, sondern strukturiert und nachvollziehbar ausgewählt.
+
+### Begründung zum Baustein NET.3.2 Firewall
+
+Die Anforderungen des Bausteins NET.3.2 wurden in der Modellierung bewusst mit dem Umsetzungsstatus **„Nein“** bewertet. In der begrenzten Projektzeit war keine eigene Firewall eingeplant. Statt eine unvollständige oder nur provisorische Firewall aufzubauen, die eine trügerische Sicherheit vermittelt hätte, hat sich das Team für eine spätere, vollständige Umsetzung entschieden. Eine Firewall ist ein zentrales Sicherheitselement. Sie soll deshalb in einem eigenen Schritt mit ausreichend Zeit sorgfältig geplant, eingerichtet und getestet werden. Die offenen Anforderungen sind damit dokumentiert und dienen als Grundlage für diese Erweiterung.
+
 
 ```
 
